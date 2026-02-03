@@ -9,3 +9,7 @@ This is a simple React demo UI.
 
 ## Purpose
 This frontend is created only for demonstration of backend integration.
+
+## Backend Dependency
+Consumes Spring Boot APIs running on http://localhost:8080
+
